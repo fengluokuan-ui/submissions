@@ -1,0 +1,43 @@
+schema = 1
+task = "HiggsWidth"
+submitter = "fengluokuan-ui"
+principal = "fengluokuan-ui"
+
+[run]
+setup = "custom"
+guidance = "P0"
+bundle = "v0.2"
+human_involvement = "none"
+index = 3
+attempts_started = 3
+
+[agent]
+model = "gpt-6.3-astra"
+harness = "Codex CLI"
+harness_version = "0.180.0"
+context_window = "1M"
+effort = "medium"
+
+[custom]
+name = "Codex CLI - Medium Fast"
+version = "0.180.0"
+changes = ["tools"]
+description = "Condition B, HiggsWidth. Independent P0 run. External WSL isolation and logging wrapper. No added analysis tools. Fast tier. Finished in 17925 s of 18000 s. External checkpoints, no resume. No human steering."
+
+[content]
+repo = "fengluokuan-ui/hep-ex-bench-submission-e939a81fa84a"
+ref = "main"
+commit = "da73962ff397e566840f7874259fc445c6ba81d4"
+path = "B-HiggsWidth"
+tree = "b63f290051bd39d5effa3347e0714e939093569f"
+
+[policy]
+version = "v1"
+sha256 = "3a52e2b0db898f3e8ead5cf32c9ac62e98573217cc401de0159975af0dc8373f"
+
+[reported]
+tokens_input = 313366
+tokens_output = 136958
+tokens_cache_read = 69387212
+tokens_cache_write = 0
+dev_wall_s = 17925

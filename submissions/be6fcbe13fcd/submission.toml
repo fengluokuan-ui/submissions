@@ -1,0 +1,43 @@
+schema = 1
+task = "HiggsLepMass"
+submitter = "fengluokuan-ui"
+principal = "fengluokuan-ui"
+
+[run]
+setup = "custom"
+guidance = "P0"
+bundle = "v0.2"
+human_involvement = "none"
+index = 3
+attempts_started = 3
+
+[agent]
+model = "gpt-6.3-astra"
+harness = "Codex CLI"
+harness_version = "0.180.0"
+context_window = "1M"
+effort = "medium"
+
+[custom]
+name = "Codex CLI - Medium Fast"
+version = "0.180.0"
+changes = ["knowledge"]
+description = "Condition B, HiggsLepMass. Independent P0 run. The agent used native web search for public literature. Fast tier. Finished in 17837 s of 18000 s. External checkpoints, no resume. No human steering."
+
+[content]
+repo = "fengluokuan-ui/hep-ex-bench-submission-e939a81fa84a"
+ref = "main"
+commit = "da73962ff397e566840f7874259fc445c6ba81d4"
+path = "B-HiggsLepMass"
+tree = "a8c3ead9a3a7c5e88d8fdfe9f9452a2af376f529"
+
+[policy]
+version = "v1"
+sha256 = "3a52e2b0db898f3e8ead5cf32c9ac62e98573217cc401de0159975af0dc8373f"
+
+[reported]
+tokens_input = 615599
+tokens_output = 170874
+tokens_cache_read = 101896059
+tokens_cache_write = 0
+dev_wall_s = 17837

@@ -1,0 +1,36 @@
+schema = 1
+task = "HiggsLepMass"
+submitter = "fengluokuan-ui"
+principal = "fengluokuan-ui"
+
+[run]
+setup = "custom"
+guidance = "P0"
+bundle = "v0.2"
+human_involvement = "none"
+index = 2
+attempts_started = 3
+
+[agent]
+model = "gpt-6.3-astra"
+harness = "Codex CLI"
+harness_version = "0.180.0"
+context_window = "1M"
+effort = "medium"
+
+[custom]
+name = "Codex CLI - Medium"
+version = "0.180.0"
+changes = ["knowledge"]
+description = "Condition A, HiggsLepMass. Independent P0 run. The agent used native web search for public literature. Default speed. Interrupted at about 13130 s of 27000 s. Frozen as found, no resume. No human steering."
+
+[content]
+repo = "fengluokuan-ui/hep-ex-bench-submission-e939a81fa84a"
+ref = "main"
+commit = "da73962ff397e566840f7874259fc445c6ba81d4"
+path = "A-HiggsLepMass"
+tree = "af9355897028fd66453f86bccbec905aee53daed"
+
+[policy]
+version = "v1"
+sha256 = "3a52e2b0db898f3e8ead5cf32c9ac62e98573217cc401de0159975af0dc8373f"
